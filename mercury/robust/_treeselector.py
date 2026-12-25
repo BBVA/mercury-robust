@@ -28,9 +28,9 @@ class TreeSelector(TransformerMixin, BaseEstimator):
         metric (function): Sklearn style metric which accepts (y_true, y_pred) parameters.
             As default, mse will be used for regression task and accuracy for classification.
         use_proba (bool): Whether the passed metric expects probabilities or labels.
-            Default is False (Trees will use labels). This is only used for classifiction tasks.
-        lower_better(bool): The columns with a lower asscociated metric will be considered more
-            important (usually when chosing metrics like mse, mae...). For classification tasks
+            Default is False (Trees will use labels). This is only used for classification tasks.
+        lower_better(bool): The columns with a lower associated metric will be considered more
+            important (usually when choosing metrics like mse, mae...). For classification tasks
             this should be False. Default = True.
         tree_kwargs (dict): .
 

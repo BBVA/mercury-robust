@@ -20,7 +20,7 @@ class TestSuite():
     Example:
         ```python
         >>> # Create tests
-        >>> drift_test = DriftTest(df_test, train_schma, name="drift_train_test")
+        >>> drift_test = DriftTest(df_test, train_schema, name="drift_train_test")
         >>> lin_comb_test = LinearCombinationsTest(df_train)
         >>> # Create the TestSuite with the tests
         >>> test_suite = TestSuite(

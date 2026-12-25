@@ -22,7 +22,7 @@ def create_tutorials(destination, silent = False):
     """
     src = '%s/tutorials' % str(files(__package__))
 
-    # When the packages is not installed and runs from source code, the path is:
+    # When the package is not installed and runs from source code, the path is:
     # `<..>/tutorials` instead of `<..>/mercury/robust/tutorials`
 
     if not os.path.exists(src):
