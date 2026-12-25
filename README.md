@@ -69,7 +69,7 @@ complexity_test = ModelSimplicityChecker(
     threshold = 0.02,
     eval_fn = roc_auc_score
 )
-drift_test = DriftTest(df_test, train_schma, name="drift_train_test")
+drift_test = DriftTest(df_test, train_schema, name="drift_train_test")
 lin_comb_test = LinearCombinationsTest(df_train)
 
 # Create the TestSuite with the tests

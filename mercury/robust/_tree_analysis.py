@@ -29,7 +29,7 @@ class SkLearnTreeCoverageAnalyzer(TreeCoverageAnalyzer):
             X: tp.Union['np.ndarray', 'pd.DataFrame', 'scipy.sparse.csr_matrix']  # noqa: F821
     ) -> "SkLearnTreeCoverageAnalyzer":
         """ Analyzes the tree. At the moment, only coverage is calculated.
-        Analysis stats can be accesed after calling this method.
+        Analysis stats can be accessed after calling this method.
 
         Args:
             X: (test) Dataset which will be analyzed.
@@ -49,7 +49,7 @@ class SkLearnTreeCoverageAnalyzer(TreeCoverageAnalyzer):
 
     def get_percent_coverage(self) -> float:
         """ Given test set (from the analyze method), get the percentage of total
-        leaves that recieved at least one sample
+        leaves that received at least one sample
         """
         num_unvisited = len(self.unvisited_leaves())
         return 1 - (num_unvisited / self.get_num_leaves())
@@ -113,7 +113,7 @@ class SkLearnTreeEnsembleCoverageAnalyzer(TreeCoverageAnalyzer):
 
     def analyze(self, X) -> "SkLearnTreeEnsembleCoverageAnalyzer":
         """ Analyzes the ensemble. At the moment, only coverage is calculated.
-        Analysis stats can be accesed after calling this method.
+        Analysis stats can be accessed after calling this method.
 
         Args:
             X: (test) Dataset which will be analyzed.
@@ -154,7 +154,7 @@ class SkLearnTreeEnsembleCoverageAnalyzer(TreeCoverageAnalyzer):
 
     def get_percent_coverage(self) -> float:
         """ Given test set (from the analyze method), gets the percentage of total
-        leaves that recieved at least one sample over all the internal trees in the ensemble.
+        leaves that received at least one sample over all the internal trees in the ensemble.
         """
         total_leaves = np.sum(
             [a.get_num_leaves() for a in self.tree_analyzers]
